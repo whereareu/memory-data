@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-06T23:11:58.994999",
+  "last_updated": "2026-12-07T07:38:33.905866",
   "sources": [
     {
       "name": "掘金",
@@ -13,30 +13,5 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": [
-    {
-      "id": "2a495e5d8c80",
-      "title": "Android 面试系列之-lifecycleScope 和 CoroutineScope(Dispatchers.Main)",
-      "summary": "lifecycleScope 和 CoroutineScope(Dispatchers.Main) 有什么区别？ 如果在里面读取 view.width，能拿到真实宽高吗？ 这其实涉及几个知识点： 两种",
-      "author": "掘金作者",
-      "source": "掘金",
-      "url": "https://juejin.cn/post/7715699153422598186",
-      "cover_image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/99e93e69379a4ebc9a13e5da9643bf3e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5r2c6b6Z5Yu_55So5LmL5YyW6aqo6b6Z:q75.awebp?rk3s=f64ab15b&x-expires=1797203516&x-signature=XlY19Nd8WihIGlvbQCuJ9UHLXfM%3D",
-      "tags": [],
-      "published_at": "2026-12-06T11:55:00",
-      "read_time_minutes": 5
-    },
-    {
-      "id": "c737b71d7991",
-      "title": "Lupine.js 的 Native 5 端实现：一套代码覆盖 iOS、Android、macOS、Windows 和 Web",
-      "summary": "同一份 TypeScript + Signals 代码覆盖 iOS、Android、macOS、Windows 原生控件与 SSR 网页，无 WebView 和虚拟 DOM，发布包 4–6 MB。",
-      "author": "掘金作者",
-      "source": "掘金",
-      "url": "https://juejin.cn/post/7715642495338790962",
-      "cover_image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b6b4d7a7c304454387a4713c4b38dd3f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgdXV3YXJl:q75.awebp?rk3s=f64ab15b&x-expires=1797203516&x-signature=tqfNBMmxf2EX3CPceY4YR%2FPLcEg%3D",
-      "tags": [],
-      "published_at": "2026-12-06T04:30:02",
-      "read_time_minutes": 5
-    }
-  ]
+  "articles": []
 }
