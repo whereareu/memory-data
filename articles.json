@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-17T02:09:05.979172",
+  "last_updated": "2026-12-17T09:31:37.281945",
   "sources": [
     {
       "name": "掘金",
@@ -13,5 +13,18 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "54969160116b",
+      "title": "Flutter—— 性能优化实战：从卡顿、内存到包体积",
+      "summary": "一、先搞清楚：Flutter 为什么会卡顿 一次界面更新大致经过： 常见问题包括： 一个小数据变化导致整棵 Widget 树重建； 列表项里做了复杂计算； 动画没有隔离，导致静态区域反复重绘； 图片尺",
+      "author": "掘金作者",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7720072182709420032",
+      "cover_image": "",
+      "tags": [],
+      "published_at": "2026-12-17T07:53:21",
+      "read_time_minutes": 5
+    }
+  ]
 }
