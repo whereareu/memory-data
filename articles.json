@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-19T10:34:51.091405",
+  "last_updated": "2026-12-19T15:45:54.628877",
   "sources": [
     {
       "name": "掘金",
@@ -13,5 +13,18 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "f8b19cf2c949",
+      "title": "Android 中的模板方法模式：从 AsyncTask 源码到 BaseActivity 实战",
+      "summary": "介绍模板方法模式，结合 AsyncTask 源码梳理执行流程与底层线程池，最后通过 BaseActivity 完成实战。",
+      "author": "掘金作者",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7720867852487589914",
+      "cover_image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/316a80099e9e4b208eda6818f6ffbdb9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo55m9:q75.awebp?rk3s=f64ab15b&x-expires=1798299951&x-signature=W0hGQSIjMNtMng5iQni3IpXvpxE%3D",
+      "tags": [],
+      "published_at": "2026-12-19T13:32:26",
+      "read_time_minutes": 5
+    }
+  ]
 }
