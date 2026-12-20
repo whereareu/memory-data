@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-20T01:46:00.870365",
+  "last_updated": "2026-12-20T07:51:00.843368",
   "sources": [
     {
       "name": "掘金",
@@ -13,5 +13,30 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "59adc02689bd",
+      "title": "AI 时代，前端怎么转型大前端？聊聊我上手 iOS 和 Android 的经历",
+      "summary": "AI 时代，前端怎么转型大前端？聊聊我上手 iOS 和 Android 的经历 最近一段时间，我这个写前端的，电脑上同时开着 VS Code、Xcode 和 Android Studio。 起因很简单",
+      "author": "掘金作者",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7720699515729133602",
+      "cover_image": "",
+      "tags": [],
+      "published_at": "2026-12-20T03:46:44",
+      "read_time_minutes": 5
+    },
+    {
+      "id": "c53ad06e26a3",
+      "title": "Android Gradle 构建详解",
+      "summary": "本文围绕AGP和Gradle, 梳理从基础配置到发布、迁移的完整流程,详细讲解Android 构建(build)的方方面面",
+      "author": "掘金作者",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7720814686640717875",
+      "cover_image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d2e740a431e64cd294ed40d34b05551a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgQm93ZW5fSmlu:q75.awebp?rk3s=f64ab15b&x-expires=1798357857&x-signature=FchJQPCcaCivq85k34uvTHxldes%3D",
+      "tags": [],
+      "published_at": "2026-12-20T00:11:54",
+      "read_time_minutes": 5
+    }
+  ]
 }
