@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-21T14:49:39.920978",
+  "last_updated": "2026-12-21T22:27:52.712343",
   "sources": [
     {
       "name": "掘金",
@@ -13,18 +13,5 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": [
-    {
-      "id": "16219a3ec096",
-      "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
-      "summary": "Flutter 现在适配鸿蒙有个挺别扭的地方，为了让业务只维护一份代码，底下先得有人维护两套 Flutter。 平时写业务可能还没什么感觉，一到升级的时候就很明显了，比如官方刚好修了一个你等了很久的",
-      "author": "掘金作者",
-      "source": "掘金",
-      "url": "https://juejin.cn/post/7721175831317970995",
-      "cover_image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/68235901b7ec4bf4b0e37ae50cb897fe~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oGL54yrZGXlsI_pg60=:q75.awebp?rk3s=f64ab15b&x-expires=1798469377&x-signature=O304QOuH2jPWr1st07f2Z%2BlPVfw%3D",
-      "tags": [],
-      "published_at": "2026-12-21T01:05:56",
-      "read_time_minutes": 5
-    }
-  ]
+  "articles": []
 }
