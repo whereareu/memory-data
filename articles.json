@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-23T06:59:58.480762",
+  "last_updated": "2026-12-23T14:48:00.498702",
   "sources": [
     {
       "name": "掘金",
@@ -13,5 +13,30 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "5a0da9eb867c",
+      "title": "Flutter 之 ColoredBox",
+      "summary": "ColoredBox 用指定颜色绘制多大的区域，取决于它最终拿到的尺寸。本文结合运行截图和 Flutter 3.50.4 源码，拆解组件的参数、布局、绘制与更新，并附上完整的可运行对照程序。",
+      "author": "掘金作者",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7722332039303544868",
+      "cover_image": "",
+      "tags": [],
+      "published_at": "2026-12-23T13:56:51",
+      "read_time_minutes": 5
+    },
+    {
+      "id": "9209df84c7f3",
+      "title": "Android 属性动画源码剖析：ObjectAnimator 是如何让 View 动起来的",
+      "summary": "以旋转动画为例，通过源码验证属性动画原理：梳理关键帧封装、插值与估值计算、VSync 帧循环及属性更新全流程。",
+      "author": "掘金作者",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7722351592587313178",
+      "cover_image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d395947fcda24c6bbbda9555a5dab8b8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zuo55m9:q75.awebp?rk3s=f64ab15b&x-expires=1798642078&x-signature=ILGoTFVDMDFiX6qVHkvY44rBjvI%3D",
+      "tags": [],
+      "published_at": "2026-12-23T12:34:15",
+      "read_time_minutes": 5
+    }
+  ]
 }
