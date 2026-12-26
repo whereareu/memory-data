@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-26T09:39:31.800218",
+  "last_updated": "2026-12-26T16:10:24.479658",
   "sources": [
     {
       "name": "掘金",
@@ -13,18 +13,5 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": [
-    {
-      "id": "7d480687ae1e",
-      "title": "Flutter 弹框交互组件完整教程",
-      "summary": "一、依赖准备 pubspec.yaml flutter pub get 导入 二、核心概念说明 Dialog：Material 内置弹窗根组件，AlertDialog 也是继承它；我们自己 class",
-      "author": "掘金作者",
-      "source": "掘金",
-      "url": "https://juejin.cn/post/7723178707302645811",
-      "cover_image": "",
-      "tags": [],
-      "published_at": "2026-12-26T07:34:28",
-      "read_time_minutes": 5
-    }
-  ]
+  "articles": []
 }
