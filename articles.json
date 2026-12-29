@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-29T00:53:57.003747",
+  "last_updated": "2026-12-29T08:00:29.817231",
   "sources": [
     {
       "name": "掘金",
@@ -13,18 +13,5 @@
       "url": "https://blog.csdn.net"
     }
   ],
-  "articles": [
-    {
-      "id": "4022a26d47c9",
-      "title": "Flutter 网络栈又有大改动，抽象的我想发国际友好问候，你看完你也想",
-      "summary": "Flutter 有个坑我也是最近才发现，之前一直都没注意到，简直了抽象的受不了。 之后 Flutter 从 3.47.7 升到 3.47.8 的时候，官方就埋了坑，升级后 Dart 发起 HTTPS",
-      "author": "掘金作者",
-      "source": "掘金",
-      "url": "https://juejin.cn/post/7723573279244894208",
-      "cover_image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8e27ae0867544141bb5f0665cc3f45e8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oGL54yrZGXlsI_pg60=:q75.awebp?rk3s=f64ab15b&x-expires=1799110434&x-signature=An6FX6kfmKFutOmvOBXOLji0zXM%3D",
-      "tags": [],
-      "published_at": "2026-12-28T01:01:51",
-      "read_time_minutes": 5
-    }
-  ]
+  "articles": []
 }
