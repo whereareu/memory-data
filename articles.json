@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-31T23:21:58.982802",
+  "last_updated": "2027-01-01T06:20:45.561156",
   "sources": [
     {
       "name": "掘金",
@@ -15,15 +15,15 @@
   ],
   "articles": [
     {
-      "id": "008e5cd81bf7",
-      "title": "Android 17 硬件加速渲染(1)创建",
-      "summary": "本文梳理 Android HWUI 硬件加速渲染初始化流程：从 ViewRootImpl 开启硬件加速，到创建 ThreadedRenderer、RootRenderNode、RenderProxy",
+      "id": "dfb8c12cbdd0",
+      "title": "Stryker安卓版下载与安装教程——6.5.1手机Linux工具箱配置",
+      "summary": "想在安卓手机上搭一个能随时打开的 Linux 安全学习环境，又不想先刷机解锁 Root，开源项目 Stryker 是一个值得了解的实现方案。Stryker——一款把 Debian 系统环境和常用命令行",
       "author": "掘金作者",
       "source": "掘金",
-      "url": "https://juejin.cn/post/7725342908622110774",
-      "cover_image": "",
+      "url": "https://juejin.cn/post/7725305865482305555",
+      "cover_image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2a200d4fd7f64c3884f2833c1589aa6f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5Luj56CB566A5Y2V6K-0:q75.awebp?rk3s=f64ab15b&x-expires=1799389243&x-signature=jWgwBTjmAa3MfkvmxC%2BUF8B6JrE%3D",
       "tags": [],
-      "published_at": "2026-12-31T14:04:14",
+      "published_at": "2026-12-31T11:45:37",
       "read_time_minutes": 5
     }
   ]
